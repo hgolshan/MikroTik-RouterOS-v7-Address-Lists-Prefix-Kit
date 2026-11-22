@@ -5,8 +5,8 @@
 # Web App: https://hgolshan.github.io/prefixlist/
 # Target List: "HETZNER"
 # Content Source: Hetzner Online (ASNs: 24940, 213230)
-# IPv4 Prefixes: 86 | IPv6 Prefixes: 5 | Total: 91
-# Generated At: 2026-11-15 08:35:39 UTC
+# IPv4 Prefixes: 87 | IPv6 Prefixes: 5 | Total: 92
+# Generated At: 2026-11-22 08:59:16 UTC
 #
 # Quick Import in RouterOS Terminal:
 #   /tool fetch url="https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/hetzner.rsc" dst-path="HETZNER.rsc"
@@ -14,7 +14,7 @@
 # =====================================================================
 
 # ---------------------------------------------------------------------
-# IPv4 Firewall Address List: [HETZNER] (86 entries)
+# IPv4 Firewall Address List: [HETZNER] (87 entries)
 # ---------------------------------------------------------------------
 /ip firewall address-list
 remove [find list="HETZNER" comment="PrefixList"]
@@ -23,6 +23,7 @@ add address=2.31.0.0/16 list="HETZNER" comment="PrefixList"
 add address=5.9.0.0/16 list="HETZNER" comment="PrefixList"
 add address=5.75.128.0/17 list="HETZNER" comment="PrefixList"
 add address=5.161.0.0/16 list="HETZNER" comment="PrefixList"
+add address=5.222.0.0/16 list="HETZNER" comment="PrefixList"
 add address=23.88.0.0/17 list="HETZNER" comment="PrefixList"
 add address=31.58.88.0/24 list="HETZNER" comment="PrefixList"
 add address=37.27.0.0/16 list="HETZNER" comment="PrefixList"
@@ -110,8 +111,8 @@ add address=216.55.108.0/22 list="HETZNER" comment="PrefixList"
 # ---------------------------------------------------------------------
 /ipv6 firewall address-list
 remove [find list="HETZNER" comment="PrefixList"]
-add address=2a06:be80::/29 list="HETZNER" comment="PrefixList"
 add address=2a12:2240::/29 list="HETZNER" comment="PrefixList"
+add address=2a06:be80::/29 list="HETZNER" comment="PrefixList"
 add address=2a01:4f9::/32 list="HETZNER" comment="PrefixList"
 add address=2a01:4f8::/32 list="HETZNER" comment="PrefixList"
 add address=2a01:4ff::/40 list="HETZNER" comment="PrefixList"

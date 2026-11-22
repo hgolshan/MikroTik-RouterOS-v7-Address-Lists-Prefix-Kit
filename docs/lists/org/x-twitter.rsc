@@ -6,7 +6,7 @@
 # Target List: "X"
 # Content Source: X (formerly Twitter) (ASNs: 13414)
 # IPv4 Prefixes: 10 | IPv6 Prefixes: 3 | Total: 13
-# Generated At: 2026-11-15 08:35:40 UTC
+# Generated At: 2026-11-22 08:59:18 UTC
 #
 # Quick Import in RouterOS Terminal:
 #   /tool fetch url="https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/x-twitter.rsc" dst-path="X.rsc"

@@ -6,7 +6,7 @@
 # Target List: "CA"
 # Content Source: Canada (CA)
 # IPv4 Prefixes: 6462 | IPv6 Prefixes: 2 | Total: 6464
-# Generated At: 2026-11-15 08:35:45 UTC
+# Generated At: 2026-11-22 08:59:23 UTC
 #
 # Quick Import in RouterOS Terminal:
 #   /tool fetch url="https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/ca.rsc" dst-path="CA.rsc"
