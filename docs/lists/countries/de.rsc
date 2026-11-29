@@ -6,7 +6,7 @@
 # Target List: "DE"
 # Content Source: Germany (DE)
 # IPv4 Prefixes: 8752 | IPv6 Prefixes: 3 | Total: 8755
-# Generated At: 2026-11-22 08:59:22 UTC
+# Generated At: 2026-11-29 09:37:27 UTC
 #
 # Quick Import in RouterOS Terminal:
 #   /tool fetch url="https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/de.rsc" dst-path="DE.rsc"

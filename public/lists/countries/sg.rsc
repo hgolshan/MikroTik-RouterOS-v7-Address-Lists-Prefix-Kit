@@ -6,7 +6,7 @@
 # Target List: "SG"
 # Content Source: Singapore (SG)
 # IPv4 Prefixes: 1757 | IPv6 Prefixes: 2 | Total: 1759
-# Generated At: 2026-11-22 08:59:24 UTC
+# Generated At: 2026-11-29 09:37:29 UTC
 #
 # Quick Import in RouterOS Terminal:
 #   /tool fetch url="https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/sg.rsc" dst-path="SG.rsc"
