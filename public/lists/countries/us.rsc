@@ -6,7 +6,7 @@
 # Target List: "US"
 # Content Source: United States (US)
 # IPv4 Prefixes: 29721 | IPv6 Prefixes: 3 | Total: 29724
-# Generated At: 2026-11-29 09:37:26 UTC
+# Generated At: 2026-12-06 09:37:53 UTC
 #
 # Quick Import in RouterOS Terminal:
 #   /tool fetch url="https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/us.rsc" dst-path="US.rsc"

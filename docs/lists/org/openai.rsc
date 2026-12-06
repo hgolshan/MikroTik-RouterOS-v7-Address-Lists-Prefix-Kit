@@ -6,7 +6,7 @@
 # Target List: "OPENAI"
 # Content Source: OpenAI (ASNs: 204990)
 # IPv4 Prefixes: 1 | IPv6 Prefixes: 1 | Total: 2
-# Generated At: 2026-11-29 09:37:23 UTC
+# Generated At: 2026-12-06 09:37:50 UTC
 #
 # Quick Import in RouterOS Terminal:
 #   /tool fetch url="https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/openai.rsc" dst-path="OPENAI.rsc"

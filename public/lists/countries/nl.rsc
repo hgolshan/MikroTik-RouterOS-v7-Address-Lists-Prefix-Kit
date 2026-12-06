@@ -6,7 +6,7 @@
 # Target List: "NL"
 # Content Source: Netherlands (NL)
 # IPv4 Prefixes: 5717 | IPv6 Prefixes: 2 | Total: 5719
-# Generated At: 2026-11-29 09:37:28 UTC
+# Generated At: 2026-12-06 09:37:55 UTC
 #
 # Quick Import in RouterOS Terminal:
 #   /tool fetch url="https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/nl.rsc" dst-path="NL.rsc"
