@@ -6,7 +6,7 @@
 # Target List: "RU"
 # Content Source: Russian Federation (RU)
 # IPv4 Prefixes: 8664 | IPv6 Prefixes: 3 | Total: 8667
-# Generated At: 2026-12-06 09:37:55 UTC
+# Generated At: 2026-12-13 15:12:36 UTC
 #
 # Quick Import in RouterOS Terminal:
 #   /tool fetch url="https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/ru.rsc" dst-path="RU.rsc"

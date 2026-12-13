@@ -6,7 +6,7 @@
 # Target List: "SPOTIFY"
 # Content Source: Spotify (ASNs: 8403)
 # IPv4 Prefixes: 5 | IPv6 Prefixes: 1 | Total: 6
-# Generated At: 2026-12-06 09:37:47 UTC
+# Generated At: 2026-12-13 15:12:08 UTC
 #
 # Quick Import in RouterOS Terminal:
 #   /tool fetch url="https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/spotify.rsc" dst-path="SPOTIFY.rsc"
