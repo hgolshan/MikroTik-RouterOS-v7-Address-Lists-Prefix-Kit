@@ -6,7 +6,7 @@
 # Target List: "ES"
 # Content Source: Spain (ES)
 # IPv4 Prefixes: 3437 | IPv6 Prefixes: 2 | Total: 3439
-# Generated At: 2026-12-13 15:12:42 UTC
+# Generated At: 2026-12-20 07:19:41 UTC
 #
 # Quick Import in RouterOS Terminal:
 #   /tool fetch url="https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/es.rsc" dst-path="ES.rsc"

@@ -6,7 +6,7 @@
 # Target List: "CH"
 # Content Source: Switzerland (CH)
 # IPv4 Prefixes: 2686 | IPv6 Prefixes: 1 | Total: 2687
-# Generated At: 2026-12-13 15:12:40 UTC
+# Generated At: 2026-12-20 07:19:39 UTC
 #
 # Quick Import in RouterOS Terminal:
 #   /tool fetch url="https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/ch.rsc" dst-path="CH.rsc"
