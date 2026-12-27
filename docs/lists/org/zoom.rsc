@@ -6,7 +6,7 @@
 # Target List: "ZOOM"
 # Content Source: Zoom Video Communications (ASNs: 23033)
 # IPv4 Prefixes: 13 | IPv6 Prefixes: 1 | Total: 14
-# Generated At: 2026-12-20 07:19:27 UTC
+# Generated At: 2026-12-27 07:56:47 UTC
 #
 # Quick Import in RouterOS Terminal:
 #   /tool fetch url="https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/zoom.rsc" dst-path="ZOOM.rsc"

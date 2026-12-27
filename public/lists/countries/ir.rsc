@@ -5,8 +5,8 @@
 # Web App: https://hgolshan.github.io/prefixlist/
 # Target List: "IR"
 # Content Source: Iran (IR)
-# IPv4 Prefixes: 1747 | IPv6 Prefixes: 5 | Total: 1752
-# Generated At: 2026-12-20 07:19:35 UTC
+# IPv4 Prefixes: 1751 | IPv6 Prefixes: 5 | Total: 1756
+# Generated At: 2026-12-27 07:56:50 UTC
 #
 # Quick Import in RouterOS Terminal:
 #   /tool fetch url="https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/ir.rsc" dst-path="IR.rsc"
@@ -14,7 +14,7 @@
 # =====================================================================
 
 # ---------------------------------------------------------------------
-# IPv4 Firewall Address List: [IR] (1747 entries)
+# IPv4 Firewall Address List: [IR] (1751 entries)
 # ---------------------------------------------------------------------
 /ip firewall address-list
 remove [find list="IR" comment="PrefixList"]
@@ -151,6 +151,7 @@ add address=45.8.160.0/22 list="IR" comment="PrefixList"
 add address=45.9.144.0/22 list="IR" comment="PrefixList"
 add address=45.9.252.0/22 list="IR" comment="PrefixList"
 add address=45.11.184.0/22 list="IR" comment="PrefixList"
+add address=45.13.77.0/24 list="IR" comment="PrefixList"
 add address=45.15.200.0/22 list="IR" comment="PrefixList"
 add address=45.15.248.0/22 list="IR" comment="PrefixList"
 add address=45.80.84.0/24 list="IR" comment="PrefixList"
@@ -689,6 +690,7 @@ add address=93.119.32.0/19 list="IR" comment="PrefixList"
 add address=93.119.64.0/19 list="IR" comment="PrefixList"
 add address=93.119.208.0/20 list="IR" comment="PrefixList"
 add address=93.126.0.0/18 list="IR" comment="PrefixList"
+add address=93.187.70.0/24 list="IR" comment="PrefixList"
 add address=93.190.24.0/21 list="IR" comment="PrefixList"
 add address=94.24.0.0/20 list="IR" comment="PrefixList"
 add address=94.24.16.0/21 list="IR" comment="PrefixList"
@@ -1007,7 +1009,6 @@ add address=185.88.152.0/22 list="IR" comment="PrefixList"
 add address=185.88.176.0/22 list="IR" comment="PrefixList"
 add address=185.88.252.0/22 list="IR" comment="PrefixList"
 add address=185.89.22.0/24 list="IR" comment="PrefixList"
-add address=185.89.112.0/22 list="IR" comment="PrefixList"
 add address=185.92.4.0/22 list="IR" comment="PrefixList"
 add address=185.92.8.0/22 list="IR" comment="PrefixList"
 add address=185.92.40.0/22 list="IR" comment="PrefixList"
@@ -1572,6 +1573,7 @@ add address=193.222.51.0/24 list="IR" comment="PrefixList"
 add address=193.228.90.0/23 list="IR" comment="PrefixList"
 add address=193.228.136.0/24 list="IR" comment="PrefixList"
 add address=193.228.168.0/23 list="IR" comment="PrefixList"
+add address=193.228.200.0/24 list="IR" comment="PrefixList"
 add address=193.242.125.0/24 list="IR" comment="PrefixList"
 add address=193.242.194.0/23 list="IR" comment="PrefixList"
 add address=193.246.174.0/23 list="IR" comment="PrefixList"
@@ -1637,6 +1639,7 @@ add address=194.143.140.0/23 list="IR" comment="PrefixList"
 add address=194.145.119.0/24 list="IR" comment="PrefixList"
 add address=194.146.68.0/23 list="IR" comment="PrefixList"
 add address=194.146.148.0/22 list="IR" comment="PrefixList"
+add address=194.147.42.0/24 list="IR" comment="PrefixList"
 add address=194.147.140.0/24 list="IR" comment="PrefixList"
 add address=194.147.142.0/24 list="IR" comment="PrefixList"
 add address=194.147.150.0/24 list="IR" comment="PrefixList"
@@ -1657,6 +1660,7 @@ add address=194.225.0.0/16 list="IR" comment="PrefixList"
 add address=194.242.22.0/24 list="IR" comment="PrefixList"
 add address=194.246.34.0/24 list="IR" comment="PrefixList"
 add address=195.2.234.0/24 list="IR" comment="PrefixList"
+add address=195.2.250.0/23 list="IR" comment="PrefixList"
 add address=195.8.102.0/24 list="IR" comment="PrefixList"
 add address=195.8.110.0/24 list="IR" comment="PrefixList"
 add address=195.8.112.0/24 list="IR" comment="PrefixList"

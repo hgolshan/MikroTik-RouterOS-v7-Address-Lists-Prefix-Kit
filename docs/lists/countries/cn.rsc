@@ -5,8 +5,8 @@
 # Web App: https://hgolshan.github.io/prefixlist/
 # Target List: "CN"
 # Content Source: China (CN)
-# IPv4 Prefixes: 5517 | IPv6 Prefixes: 3 | Total: 5520
-# Generated At: 2026-12-20 07:19:36 UTC
+# IPv4 Prefixes: 5515 | IPv6 Prefixes: 3 | Total: 5518
+# Generated At: 2026-12-27 07:56:50 UTC
 #
 # Quick Import in RouterOS Terminal:
 #   /tool fetch url="https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/cn.rsc" dst-path="CN.rsc"
@@ -14,7 +14,7 @@
 # =====================================================================
 
 # ---------------------------------------------------------------------
-# IPv4 Firewall Address List: [CN] (5517 entries)
+# IPv4 Firewall Address List: [CN] (5515 entries)
 # ---------------------------------------------------------------------
 /ip firewall address-list
 remove [find list="CN" comment="PrefixList"]
@@ -102,6 +102,7 @@ add address=27.50.128.0/17 list="CN" comment="PrefixList"
 add address=27.54.72.0/21 list="CN" comment="PrefixList"
 add address=27.54.152.0/21 list="CN" comment="PrefixList"
 add address=27.54.192.0/18 list="CN" comment="PrefixList"
+add address=27.98.202.0/23 list="CN" comment="PrefixList"
 add address=27.98.208.0/20 list="CN" comment="PrefixList"
 add address=27.98.224.0/19 list="CN" comment="PrefixList"
 add address=27.99.128.0/17 list="CN" comment="PrefixList"
@@ -1766,7 +1767,6 @@ add address=103.97.188.0/22 list="CN" comment="PrefixList"
 add address=103.97.192.0/22 list="CN" comment="PrefixList"
 add address=103.97.228.0/23 list="CN" comment="PrefixList"
 add address=103.98.0.0/23 list="CN" comment="PrefixList"
-add address=103.98.28.0/23 list="CN" comment="PrefixList"
 add address=103.98.40.0/21 list="CN" comment="PrefixList"
 add address=103.98.48.0/22 list="CN" comment="PrefixList"
 add address=103.98.56.0/22 list="CN" comment="PrefixList"
@@ -1933,7 +1933,6 @@ add address=103.116.128.0/22 list="CN" comment="PrefixList"
 add address=103.116.138.0/23 list="CN" comment="PrefixList"
 add address=103.116.148.0/22 list="CN" comment="PrefixList"
 add address=103.116.184.0/22 list="CN" comment="PrefixList"
-add address=103.116.206.0/23 list="CN" comment="PrefixList"
 add address=103.116.220.0/22 list="CN" comment="PrefixList"
 add address=103.116.224.0/21 list="CN" comment="PrefixList"
 add address=103.117.16.0/22 list="CN" comment="PrefixList"
@@ -2214,7 +2213,6 @@ add address=103.158.0.0/23 list="CN" comment="PrefixList"
 add address=103.158.8.0/23 list="CN" comment="PrefixList"
 add address=103.158.16.0/23 list="CN" comment="PrefixList"
 add address=103.158.74.0/23 list="CN" comment="PrefixList"
-add address=103.158.190.0/23 list="CN" comment="PrefixList"
 add address=103.158.200.0/23 list="CN" comment="PrefixList"
 add address=103.158.224.0/23 list="CN" comment="PrefixList"
 add address=103.159.122.0/23 list="CN" comment="PrefixList"
@@ -2267,7 +2265,6 @@ add address=103.169.216.0/23 list="CN" comment="PrefixList"
 add address=103.170.4.0/23 list="CN" comment="PrefixList"
 add address=103.170.72.0/23 list="CN" comment="PrefixList"
 add address=103.170.134.0/23 list="CN" comment="PrefixList"
-add address=103.170.210.0/23 list="CN" comment="PrefixList"
 add address=103.170.212.0/23 list="CN" comment="PrefixList"
 add address=103.171.32.0/23 list="CN" comment="PrefixList"
 add address=103.171.166.0/23 list="CN" comment="PrefixList"
@@ -2440,7 +2437,6 @@ add address=103.205.108.0/22 list="CN" comment="PrefixList"
 add address=103.205.116.0/22 list="CN" comment="PrefixList"
 add address=103.205.120.0/22 list="CN" comment="PrefixList"
 add address=103.205.136.0/22 list="CN" comment="PrefixList"
-add address=103.205.162.0/24 list="CN" comment="PrefixList"
 add address=103.205.188.0/22 list="CN" comment="PrefixList"
 add address=103.205.192.0/21 list="CN" comment="PrefixList"
 add address=103.205.200.0/22 list="CN" comment="PrefixList"
@@ -3532,7 +3528,6 @@ add address=137.59.59.0/24 list="CN" comment="PrefixList"
 add address=137.59.88.0/22 list="CN" comment="PrefixList"
 add address=138.252.72.0/23 list="CN" comment="PrefixList"
 add address=138.252.78.0/23 list="CN" comment="PrefixList"
-add address=138.252.96.0/23 list="CN" comment="PrefixList"
 add address=138.252.118.0/23 list="CN" comment="PrefixList"
 add address=138.252.162.0/23 list="CN" comment="PrefixList"
 add address=139.5.56.0/21 list="CN" comment="PrefixList"
@@ -3577,6 +3572,9 @@ add address=140.246.0.0/16 list="CN" comment="PrefixList"
 add address=140.249.0.0/16 list="CN" comment="PrefixList"
 add address=140.250.0.0/16 list="CN" comment="PrefixList"
 add address=140.255.0.0/16 list="CN" comment="PrefixList"
+add address=141.229.14.0/23 list="CN" comment="PrefixList"
+add address=141.229.20.0/23 list="CN" comment="PrefixList"
+add address=141.229.84.0/23 list="CN" comment="PrefixList"
 add address=142.86.0.0/16 list="CN" comment="PrefixList"
 add address=143.64.0.0/16 list="CN" comment="PrefixList"
 add address=144.0.0.0/16 list="CN" comment="PrefixList"

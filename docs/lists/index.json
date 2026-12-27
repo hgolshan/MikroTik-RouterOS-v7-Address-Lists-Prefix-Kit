@@ -1,7 +1,7 @@
 {
   "repository": "https://github.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit",
   "author": "Hossein Golshan",
-  "generatedAt": "2026-12-20T07:18:58.235Z",
+  "generatedAt": "2026-12-27T07:56:29.227Z",
   "totalLists": 48,
   "lists": [
     {
@@ -16,13 +16,13 @@
         19527,
         43515
       ],
-      "ipv4Count": 97,
+      "ipv4Count": 100,
       "ipv6Count": 70,
-      "totalPrefixes": 167,
+      "totalPrefixes": 170,
       "filename": "org/google.rsc",
       "rscUrl": "/lists/org/google.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/google.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -35,13 +35,13 @@
         13335,
         209242
       ],
-      "ipv4Count": 1348,
-      "ipv6Count": 2736,
-      "totalPrefixes": 4084,
+      "ipv4Count": 1344,
+      "ipv6Count": 2707,
+      "totalPrefixes": 4051,
       "filename": "org/cloudflare.rsc",
       "rscUrl": "/lists/org/cloudflare.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/cloudflare.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -54,13 +54,13 @@
         16509,
         14618
       ],
-      "ipv4Count": 5984,
-      "ipv6Count": 4349,
-      "totalPrefixes": 10333,
+      "ipv4Count": 5973,
+      "ipv6Count": 4302,
+      "totalPrefixes": 10275,
       "filename": "org/amazon.rsc",
       "rscUrl": "/lists/org/amazon.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/amazon.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -74,13 +74,13 @@
         8068,
         8069
       ],
-      "ipv4Count": 979,
-      "ipv6Count": 125,
-      "totalPrefixes": 1104,
+      "ipv4Count": 984,
+      "ipv6Count": 128,
+      "totalPrefixes": 1112,
       "filename": "org/microsoft.rsc",
       "rscUrl": "/lists/org/microsoft.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/microsoft.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -99,7 +99,7 @@
       "filename": "org/meta.rsc",
       "rscUrl": "/lists/org/meta.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/meta.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -118,7 +118,7 @@
       "filename": "org/netflix.rsc",
       "rscUrl": "/lists/org/netflix.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/netflix.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -140,7 +140,7 @@
       "filename": "org/telegram.rsc",
       "rscUrl": "/lists/org/telegram.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/telegram.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -158,7 +158,7 @@
       "filename": "org/apple.rsc",
       "rscUrl": "/lists/org/apple.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/apple.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -176,7 +176,7 @@
       "filename": "org/github.rsc",
       "rscUrl": "/lists/org/github.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/github.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -189,12 +189,12 @@
         54113
       ],
       "ipv4Count": 115,
-      "ipv6Count": 407,
-      "totalPrefixes": 522,
+      "ipv6Count": 613,
+      "totalPrefixes": 728,
       "filename": "org/fastly.rsc",
       "rscUrl": "/lists/org/fastly.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/fastly.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -208,12 +208,12 @@
         16625
       ],
       "ipv4Count": 118,
-      "ipv6Count": 586,
-      "totalPrefixes": 704,
+      "ipv6Count": 578,
+      "totalPrefixes": 696,
       "filename": "org/akamai.rsc",
       "rscUrl": "/lists/org/akamai.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/akamai.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -232,7 +232,7 @@
       "filename": "org/hetzner.rsc",
       "rscUrl": "/lists/org/hetzner.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/hetzner.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -244,13 +244,13 @@
       "asns": [
         16276
       ],
-      "ipv4Count": 668,
-      "ipv6Count": 20,
-      "totalPrefixes": 688,
+      "ipv4Count": 669,
+      "ipv6Count": 21,
+      "totalPrefixes": 690,
       "filename": "org/ovh.rsc",
       "rscUrl": "/lists/org/ovh.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/ovh.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -263,12 +263,12 @@
         14061
       ],
       "ipv4Count": 177,
-      "ipv6Count": 13,
-      "totalPrefixes": 190,
+      "ipv6Count": 16,
+      "totalPrefixes": 193,
       "filename": "org/digitalocean.rsc",
       "rscUrl": "/lists/org/digitalocean.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/digitalocean.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -280,13 +280,13 @@
       "asns": [
         31898
       ],
-      "ipv4Count": 1226,
-      "ipv6Count": 535,
-      "totalPrefixes": 1761,
+      "ipv4Count": 1249,
+      "ipv6Count": 573,
+      "totalPrefixes": 1822,
       "filename": "org/oracle.rsc",
       "rscUrl": "/lists/org/oracle.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/oracle.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -304,7 +304,7 @@
       "filename": "org/spotify.rsc",
       "rscUrl": "/lists/org/spotify.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/spotify.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -322,7 +322,7 @@
       "filename": "org/zoom.rsc",
       "rscUrl": "/lists/org/zoom.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/zoom.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -340,7 +340,7 @@
       "filename": "org/linkedin.rsc",
       "rscUrl": "/lists/org/linkedin.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/linkedin.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -358,7 +358,7 @@
       "filename": "org/x-twitter.rsc",
       "rscUrl": "/lists/org/x-twitter.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/x-twitter.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -371,12 +371,12 @@
         32590
       ],
       "ipv4Count": 20,
-      "ipv6Count": 26,
-      "totalPrefixes": 46,
+      "ipv6Count": 21,
+      "totalPrefixes": 41,
       "filename": "org/valve.rsc",
       "rscUrl": "/lists/org/valve.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/valve.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -390,12 +390,12 @@
         45102
       ],
       "ipv4Count": 281,
-      "ipv6Count": 82,
-      "totalPrefixes": 363,
+      "ipv6Count": 83,
+      "totalPrefixes": 364,
       "filename": "org/alibaba.rsc",
       "rscUrl": "/lists/org/alibaba.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/alibaba.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -408,13 +408,13 @@
         138699,
         396986
       ],
-      "ipv4Count": 120,
-      "ipv6Count": 97,
-      "totalPrefixes": 217,
+      "ipv4Count": 119,
+      "ipv6Count": 18,
+      "totalPrefixes": 137,
       "filename": "org/bytedance.rsc",
       "rscUrl": "/lists/org/bytedance.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/bytedance.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -433,7 +433,7 @@
       "filename": "org/discord.rsc",
       "rscUrl": "/lists/org/discord.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/discord.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -451,7 +451,7 @@
       "filename": "org/openai.rsc",
       "rscUrl": "/lists/org/openai.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/openai.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -463,13 +463,13 @@
       "asns": [
         20473
       ],
-      "ipv4Count": 1013,
-      "ipv6Count": 428,
-      "totalPrefixes": 1441,
+      "ipv4Count": 856,
+      "ipv6Count": 418,
+      "totalPrefixes": 1274,
       "filename": "org/vultr.rsc",
       "rscUrl": "/lists/org/vultr.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/org/vultr.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -479,13 +479,13 @@
       "type": "country",
       "iso2": "US",
       "flag": "🇺🇸",
-      "ipv4Count": 29721,
+      "ipv4Count": 30301,
       "ipv6Count": 3,
-      "totalPrefixes": 29724,
+      "totalPrefixes": 30304,
       "filename": "countries/us.rsc",
       "rscUrl": "/lists/countries/us.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/us.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -495,13 +495,13 @@
       "type": "country",
       "iso2": "DE",
       "flag": "🇩🇪",
-      "ipv4Count": 8752,
+      "ipv4Count": 8765,
       "ipv6Count": 3,
-      "totalPrefixes": 8755,
+      "totalPrefixes": 8768,
       "filename": "countries/de.rsc",
       "rscUrl": "/lists/countries/de.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/de.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -511,13 +511,13 @@
       "type": "country",
       "iso2": "GB",
       "flag": "🇬🇧",
-      "ipv4Count": 8224,
+      "ipv4Count": 8288,
       "ipv6Count": 3,
-      "totalPrefixes": 8227,
+      "totalPrefixes": 8291,
       "filename": "countries/gb.rsc",
       "rscUrl": "/lists/countries/gb.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/gb.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -527,13 +527,13 @@
       "type": "country",
       "iso2": "FR",
       "flag": "🇫🇷",
-      "ipv4Count": 4175,
+      "ipv4Count": 4194,
       "ipv6Count": 3,
-      "totalPrefixes": 4178,
+      "totalPrefixes": 4197,
       "filename": "countries/fr.rsc",
       "rscUrl": "/lists/countries/fr.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/fr.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -543,13 +543,13 @@
       "type": "country",
       "iso2": "IR",
       "flag": "🇮🇷",
-      "ipv4Count": 1747,
+      "ipv4Count": 1751,
       "ipv6Count": 5,
-      "totalPrefixes": 1752,
+      "totalPrefixes": 1756,
       "filename": "countries/ir.rsc",
       "rscUrl": "/lists/countries/ir.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/ir.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -559,13 +559,13 @@
       "type": "country",
       "iso2": "CN",
       "flag": "🇨🇳",
-      "ipv4Count": 5517,
+      "ipv4Count": 5515,
       "ipv6Count": 3,
-      "totalPrefixes": 5520,
+      "totalPrefixes": 5518,
       "filename": "countries/cn.rsc",
       "rscUrl": "/lists/countries/cn.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/cn.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -575,13 +575,13 @@
       "type": "country",
       "iso2": "RU",
       "flag": "🇷🇺",
-      "ipv4Count": 8664,
+      "ipv4Count": 8711,
       "ipv6Count": 3,
-      "totalPrefixes": 8667,
+      "totalPrefixes": 8714,
       "filename": "countries/ru.rsc",
       "rscUrl": "/lists/countries/ru.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/ru.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -591,13 +591,13 @@
       "type": "country",
       "iso2": "NL",
       "flag": "🇳🇱",
-      "ipv4Count": 5717,
+      "ipv4Count": 5793,
       "ipv6Count": 2,
-      "totalPrefixes": 5719,
+      "totalPrefixes": 5795,
       "filename": "countries/nl.rsc",
       "rscUrl": "/lists/countries/nl.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/nl.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -607,13 +607,13 @@
       "type": "country",
       "iso2": "JP",
       "flag": "🇯🇵",
-      "ipv4Count": 3201,
+      "ipv4Count": 3207,
       "ipv6Count": 3,
-      "totalPrefixes": 3204,
+      "totalPrefixes": 3210,
       "filename": "countries/jp.rsc",
       "rscUrl": "/lists/countries/jp.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/jp.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -623,13 +623,13 @@
       "type": "country",
       "iso2": "IN",
       "flag": "🇮🇳",
-      "ipv4Count": 7219,
+      "ipv4Count": 7261,
       "ipv6Count": 3,
-      "totalPrefixes": 7222,
+      "totalPrefixes": 7264,
       "filename": "countries/in.rsc",
       "rscUrl": "/lists/countries/in.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/in.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -639,13 +639,13 @@
       "type": "country",
       "iso2": "BR",
       "flag": "🇧🇷",
-      "ipv4Count": 4929,
+      "ipv4Count": 5237,
       "ipv6Count": 1,
-      "totalPrefixes": 4930,
+      "totalPrefixes": 5238,
       "filename": "countries/br.rsc",
       "rscUrl": "/lists/countries/br.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/br.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -655,13 +655,13 @@
       "type": "country",
       "iso2": "CA",
       "flag": "🇨🇦",
-      "ipv4Count": 6462,
+      "ipv4Count": 6450,
       "ipv6Count": 2,
-      "totalPrefixes": 6464,
+      "totalPrefixes": 6452,
       "filename": "countries/ca.rsc",
       "rscUrl": "/lists/countries/ca.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/ca.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -671,13 +671,13 @@
       "type": "country",
       "iso2": "AU",
       "flag": "🇦🇺",
-      "ipv4Count": 5674,
+      "ipv4Count": 5677,
       "ipv6Count": 2,
-      "totalPrefixes": 5676,
+      "totalPrefixes": 5679,
       "filename": "countries/au.rsc",
       "rscUrl": "/lists/countries/au.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/au.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -687,13 +687,13 @@
       "type": "country",
       "iso2": "TR",
       "flag": "🇹🇷",
-      "ipv4Count": 1623,
+      "ipv4Count": 1639,
       "ipv6Count": 2,
-      "totalPrefixes": 1625,
+      "totalPrefixes": 1641,
       "filename": "countries/tr.rsc",
       "rscUrl": "/lists/countries/tr.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/tr.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -703,13 +703,13 @@
       "type": "country",
       "iso2": "SG",
       "flag": "🇸🇬",
-      "ipv4Count": 1757,
+      "ipv4Count": 1767,
       "ipv6Count": 2,
-      "totalPrefixes": 1759,
+      "totalPrefixes": 1769,
       "filename": "countries/sg.rsc",
       "rscUrl": "/lists/countries/sg.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/sg.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -719,13 +719,13 @@
       "type": "country",
       "iso2": "AE",
       "flag": "🇦🇪",
-      "ipv4Count": 1227,
+      "ipv4Count": 1236,
       "ipv6Count": 2,
-      "totalPrefixes": 1229,
+      "totalPrefixes": 1238,
       "filename": "countries/ae.rsc",
       "rscUrl": "/lists/countries/ae.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/ae.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -735,13 +735,13 @@
       "type": "country",
       "iso2": "CH",
       "flag": "🇨🇭",
-      "ipv4Count": 2686,
+      "ipv4Count": 2698,
       "ipv6Count": 1,
-      "totalPrefixes": 2687,
+      "totalPrefixes": 2699,
       "filename": "countries/ch.rsc",
       "rscUrl": "/lists/countries/ch.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/ch.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -751,13 +751,13 @@
       "type": "country",
       "iso2": "SE",
       "flag": "🇸🇪",
-      "ipv4Count": 2056,
+      "ipv4Count": 2064,
       "ipv6Count": 2,
-      "totalPrefixes": 2058,
+      "totalPrefixes": 2066,
       "filename": "countries/se.rsc",
       "rscUrl": "/lists/countries/se.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/se.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -767,13 +767,13 @@
       "type": "country",
       "iso2": "KR",
       "flag": "🇰🇷",
-      "ipv4Count": 999,
+      "ipv4Count": 1003,
       "ipv6Count": 2,
-      "totalPrefixes": 1001,
+      "totalPrefixes": 1005,
       "filename": "countries/kr.rsc",
       "rscUrl": "/lists/countries/kr.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/kr.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -783,13 +783,13 @@
       "type": "country",
       "iso2": "IT",
       "flag": "🇮🇹",
-      "ipv4Count": 3375,
+      "ipv4Count": 3397,
       "ipv6Count": 2,
-      "totalPrefixes": 3377,
+      "totalPrefixes": 3399,
       "filename": "countries/it.rsc",
       "rscUrl": "/lists/countries/it.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/it.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -799,13 +799,13 @@
       "type": "country",
       "iso2": "ES",
       "flag": "🇪🇸",
-      "ipv4Count": 3437,
+      "ipv4Count": 3444,
       "ipv6Count": 2,
-      "totalPrefixes": 3439,
+      "totalPrefixes": 3446,
       "filename": "countries/es.rsc",
       "rscUrl": "/lists/countries/es.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/es.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -815,13 +815,13 @@
       "type": "country",
       "iso2": "PL",
       "flag": "🇵🇱",
-      "ipv4Count": 3954,
+      "ipv4Count": 3967,
       "ipv6Count": 2,
-      "totalPrefixes": 3956,
+      "totalPrefixes": 3969,
       "filename": "countries/pl.rsc",
       "rscUrl": "/lists/countries/pl.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/pl.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     },
     {
@@ -831,13 +831,13 @@
       "type": "country",
       "iso2": "UA",
       "flag": "🇺🇦",
-      "ipv4Count": 2666,
+      "ipv4Count": 2667,
       "ipv6Count": 1,
-      "totalPrefixes": 2667,
+      "totalPrefixes": 2668,
       "filename": "countries/ua.rsc",
       "rscUrl": "/lists/countries/ua.rsc",
       "rawUrl": "https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/ua.rsc",
-      "lastUpdated": "2026-12-20T07:18:58.235Z",
+      "lastUpdated": "2026-12-27T07:56:29.227Z",
       "isLiveSynced": true
     }
   ]

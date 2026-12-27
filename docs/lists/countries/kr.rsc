@@ -5,8 +5,8 @@
 # Web App: https://hgolshan.github.io/prefixlist/
 # Target List: "KR"
 # Content Source: South Korea (KR)
-# IPv4 Prefixes: 999 | IPv6 Prefixes: 2 | Total: 1001
-# Generated At: 2026-12-20 07:19:40 UTC
+# IPv4 Prefixes: 1003 | IPv6 Prefixes: 2 | Total: 1005
+# Generated At: 2026-12-27 07:56:51 UTC
 #
 # Quick Import in RouterOS Terminal:
 #   /tool fetch url="https://raw.githubusercontent.com/hgolshan/MikroTik-RouterOS-v7-Address-Lists-Prefix-Kit/main/public/lists/countries/kr.rsc" dst-path="KR.rsc"
@@ -14,7 +14,7 @@
 # =====================================================================
 
 # ---------------------------------------------------------------------
-# IPv4 Firewall Address List: [KR] (999 entries)
+# IPv4 Firewall Address List: [KR] (1003 entries)
 # ---------------------------------------------------------------------
 /ip firewall address-list
 remove [find list="KR" comment="PrefixList"]
@@ -36,6 +36,7 @@ add address=14.138.0.0/16 list="KR" comment="PrefixList"
 add address=14.192.80.0/20 list="KR" comment="PrefixList"
 add address=14.206.0.0/16 list="KR" comment="PrefixList"
 add address=23.133.68.0/24 list="KR" comment="PrefixList"
+add address=23.140.36.0/24 list="KR" comment="PrefixList"
 add address=23.142.12.0/24 list="KR" comment="PrefixList"
 add address=27.0.236.0/22 list="KR" comment="PrefixList"
 add address=27.1.0.0/16 list="KR" comment="PrefixList"
@@ -310,7 +311,6 @@ add address=103.139.214.0/23 list="KR" comment="PrefixList"
 add address=103.139.216.0/23 list="KR" comment="PrefixList"
 add address=103.140.12.0/23 list="KR" comment="PrefixList"
 add address=103.140.208.0/22 list="KR" comment="PrefixList"
-add address=103.140.220.0/23 list="KR" comment="PrefixList"
 add address=103.141.18.0/23 list="KR" comment="PrefixList"
 add address=103.141.190.0/23 list="KR" comment="PrefixList"
 add address=103.143.32.0/23 list="KR" comment="PrefixList"
@@ -697,6 +697,9 @@ add address=138.252.134.0/23 list="KR" comment="PrefixList"
 add address=139.5.224.0/22 list="KR" comment="PrefixList"
 add address=139.150.0.0/16 list="KR" comment="PrefixList"
 add address=141.223.0.0/16 list="KR" comment="PrefixList"
+add address=141.229.86.0/23 list="KR" comment="PrefixList"
+add address=141.229.88.0/23 list="KR" comment="PrefixList"
+add address=141.229.198.0/23 list="KR" comment="PrefixList"
 add address=143.248.0.0/16 list="KR" comment="PrefixList"
 add address=144.48.40.0/21 list="KR" comment="PrefixList"
 add address=144.48.92.0/22 list="KR" comment="PrefixList"
@@ -719,13 +722,12 @@ add address=152.99.0.0/16 list="KR" comment="PrefixList"
 add address=152.149.0.0/16 list="KR" comment="PrefixList"
 add address=154.10.0.0/16 list="KR" comment="PrefixList"
 add address=155.230.0.0/16 list="KR" comment="PrefixList"
+add address=156.9.148.0/22 list="KR" comment="PrefixList"
 add address=156.147.0.0/16 list="KR" comment="PrefixList"
 add address=157.66.64.0/23 list="KR" comment="PrefixList"
 add address=157.119.32.0/21 list="KR" comment="PrefixList"
 add address=157.197.0.0/16 list="KR" comment="PrefixList"
 add address=158.44.0.0/16 list="KR" comment="PrefixList"
-add address=160.20.142.0/24 list="KR" comment="PrefixList"
-add address=160.22.155.0/24 list="KR" comment="PrefixList"
 add address=160.30.106.0/23 list="KR" comment="PrefixList"
 add address=160.30.229.0/24 list="KR" comment="PrefixList"
 add address=160.30.232.0/23 list="KR" comment="PrefixList"
@@ -741,6 +743,7 @@ add address=162.4.5.0/24 list="KR" comment="PrefixList"
 add address=162.4.50.0/23 list="KR" comment="PrefixList"
 add address=162.222.172.0/22 list="KR" comment="PrefixList"
 add address=163.53.156.0/22 list="KR" comment="PrefixList"
+add address=163.61.162.0/26 list="KR" comment="PrefixList"
 add address=163.61.222.0/23 list="KR" comment="PrefixList"
 add address=163.128.0.0/23 list="KR" comment="PrefixList"
 add address=163.128.170.0/23 list="KR" comment="PrefixList"
@@ -777,6 +780,7 @@ add address=168.154.0.0/16 list="KR" comment="PrefixList"
 add address=168.188.0.0/16 list="KR" comment="PrefixList"
 add address=168.219.0.0/16 list="KR" comment="PrefixList"
 add address=168.248.0.0/15 list="KR" comment="PrefixList"
+add address=169.128.224.0/22 list="KR" comment="PrefixList"
 add address=169.140.0.0/16 list="KR" comment="PrefixList"
 add address=169.208.0.0/12 list="KR" comment="PrefixList"
 add address=175.28.32.0/20 list="KR" comment="PrefixList"
